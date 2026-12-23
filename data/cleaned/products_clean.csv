@@ -1,0 +1,601 @@
+product_id,product_name,category,brand,cost_price,mrp
+P0001,Electronics Item 1,Electronics,Voltix,2613.23,5239
+P0002,Fashion Item 2,Fashion,Kiara,853.06,2419
+P0003,Footwear Item 3,Footwear,Voltix,1128.86,2679
+P0004,Home Item 4,Home & Kitchen,Kiara,887.92,2389
+P0005,Fashion Item 5,Fashion,Nimbus,1060.5,2309
+P0006,Beauty Item 6,Beauty,Aarav,342.07,589
+P0007,Fashion Item 7,Fashion,Zyro,559.85,1549
+P0008,Fashion Item 8,Fashion,UrbanNest,1414.64,2439
+P0009,Fashion Item 9,Fashion,Zyro,797.02,1519
+P0010,Fashion Item 10,Fashion,Kiara,336.15,589
+P0011,Fashion Item 11,Fashion,Voltix,1320.43,2409
+P0012,Electronics Item 12,Electronics,Zyro,1410.77,3089
+P0013,Beauty Item 13,Beauty,UrbanNest,230.38,499
+P0014,Fashion Item 14,Fashion,Voltix,598.1,1689
+P0015,Fashion Item 15,Fashion,Nimbus,513.18,1079
+P0016,Fashion Item 16,Fashion,Aarav,575.26,1209
+P0017,Fashion Item 17,Fashion,Zyro,420.43,779
+P0018,Fashion Item 18,Fashion,Nimbus,191.53,389
+P0019,Fashion Item 19,Fashion,Aarav,197.5,469
+P0020,Fashion Item 20,Fashion,Nimbus,369.72,909
+P0021,Fashion Item 21,Fashion,Nimbus,673.11,1239
+P0022,Beauty Item 22,Beauty,Kiara,604.81,1269
+P0023,Fashion Item 23,Fashion,Zyro,292.2,779
+P0024,Home Item 24,Home & Kitchen,UrbanNest,1120.9,2039
+P0025,Fashion Item 25,Fashion,Zyro,1050.09,2339
+P0026,Electronics Item 26,Electronics,UrbanNest,1463.78,3489
+P0027,Fashion Item 27,Fashion,Kiara,930.61,2459
+P0028,Fashion Item 28,Fashion,Zyro,680.95,1709
+P0029,Footwear Item 29,Footwear,Nimbus,1226.78,3379
+P0030,Home Item 30,Home & Kitchen,Nimbus,545.66,1029
+P0031,Beauty Item 31,Beauty,Voltix,523.82,1039
+P0032,Footwear Item 32,Footwear,Aarav,578.38,979
+P0033,Home Item 33,Home & Kitchen,Aarav,1080.33,2759
+P0034,Electronics Item 34,Electronics,Voltix,1266.83,2969
+P0035,Beauty Item 35,Beauty,Voltix,188.13,369
+P0036,Electronics Item 36,Electronics,Voltix,2165.25,4429
+P0037,Fashion Item 37,Fashion,UrbanNest,325.24,669
+P0038,Home Item 38,Home & Kitchen,Aarav,369.13,989
+P0039,Beauty Item 39,Beauty,Zyro,237.62,669
+P0040,Beauty Item 40,Beauty,Voltix,185.13,349
+P0041,Home Item 41,Home & Kitchen,Voltix,168.08,319
+P0042,Fashion Item 42,Fashion,Voltix,403.21,1129
+P0043,Electronics Item 43,Electronics,UrbanNest,1103.81,1979
+P0044,Footwear Item 44,Footwear,UrbanNest,1364.5,2519
+P0045,Beauty Item 45,Beauty,UrbanNest,64.28,159
+P0046,Fashion Item 46,Fashion,Voltix,849.91,1729
+P0047,Footwear Item 47,Footwear,Aarav,889.21,2139
+P0048,Home Item 48,Home & Kitchen,Nimbus,932.18,1669
+P0049,Fashion Item 49,Fashion,Aarav,558.49,1419
+P0050,Beauty Item 50,Beauty,Kiara,495.69,889
+P0051,Home Item 51,Home & Kitchen,UrbanNest,833.07,1619
+P0052,Fashion Item 52,Fashion,Nimbus,510.93,1289
+P0053,Home Item 53,Home & Kitchen,Zyro,656.44,1159
+P0054,Electronics Item 54,Electronics,UrbanNest,1766.21,3169
+P0055,Fashion Item 55,Fashion,Kiara,264.1,519
+P0056,Beauty Item 56,Beauty,Kiara,327.1,689
+P0057,Electronics Item 57,Electronics,Kiara,2094.45,4129
+P0058,Electronics Item 58,Electronics,Kiara,3213.09,6209
+P0059,Home Item 59,Home & Kitchen,Kiara,536.86,1429
+P0060,Fashion Item 60,Fashion,Kiara,900.04,1999
+P0061,Electronics Item 61,Electronics,Aarav,3695.91,6329
+P0062,Footwear Item 62,Footwear,Kiara,808.91,1489
+P0063,Beauty Item 63,Beauty,Zyro,306.1,829
+P0064,Beauty Item 64,Beauty,Nimbus,338.06,599
+P0065,Home Item 65,Home & Kitchen,Aarav,149.56,409
+P0066,Fashion Item 66,Fashion,Zyro,1140.72,2189
+P0067,Electronics Item 67,Electronics,Zyro,2882.84,6639
+P0068,Beauty Item 68,Beauty,UrbanNest,112.4,269
+P0069,Footwear Item 69,Footwear,Zyro,1160.79,2469
+P0070,Footwear Item 70,Footwear,Voltix,1123.75,3039
+P0071,Fashion Item 71,Fashion,Kiara,230.17,389
+P0072,Fashion Item 72,Fashion,Kiara,682.73,1159
+P0073,Fashion Item 73,Fashion,Nimbus,329.38,839
+P0074,Fashion Item 74,Fashion,Voltix,795.78,1349
+P0075,Footwear Item 75,Footwear,Kiara,571.07,969
+P0076,Electronics Item 76,Electronics,Aarav,250.77,659
+P0077,Electronics Item 77,Electronics,Nimbus,201.08,569
+P0078,Footwear Item 78,Footwear,Zyro,1564.88,3349
+P0079,Beauty Item 79,Beauty,Zyro,108.17,249
+P0080,Home Item 80,Home & Kitchen,Zyro,385.34,819
+P0081,Footwear Item 81,Footwear,Aarav,1138.9,2379
+P0082,Electronics Item 82,Electronics,Voltix,2831.62,5259
+P0083,Beauty Item 83,Beauty,UrbanNest,141.71,279
+P0084,Fashion Item 84,Fashion,UrbanNest,720.82,1509
+P0085,Footwear Item 85,Footwear,Nimbus,893.48,1879
+P0086,Electronics Item 86,Electronics,Voltix,1233.51,2109
+P0087,Footwear Item 87,Footwear,UrbanNest,1237.92,2919
+P0088,Electronics Item 88,Electronics,Kiara,3076.88,7739
+P0089,Fashion Item 89,Fashion,Aarav,406.63,949
+P0090,Electronics Item 90,Electronics,Voltix,1076.8,1969
+P0091,Beauty Item 91,Beauty,UrbanNest,275.5,649
+P0092,Beauty Item 92,Beauty,Aarav,691.73,1349
+P0093,Home Item 93,Home & Kitchen,Nimbus,1044.88,2349
+P0094,Beauty Item 94,Beauty,Voltix,525.59,1169
+P0095,Home Item 95,Home & Kitchen,Voltix,1462.26,2729
+P0096,Fashion Item 96,Fashion,Zyro,324.87,819
+P0097,Home Item 97,Home & Kitchen,Aarav,1320.78,2619
+P0098,Beauty Item 98,Beauty,Aarav,684.18,1389
+P0099,Home Item 99,Home & Kitchen,UrbanNest,1190.82,2159
+P0100,Home Item 100,Home & Kitchen,Nimbus,774.43,1339
+P0101,Home Item 101,Home & Kitchen,Zyro,1060.42,2749
+P0102,Fashion Item 102,Fashion,Voltix,157.02,379
+P0103,Fashion Item 103,Fashion,Aarav,358.17,929
+P0104,Home Item 104,Home & Kitchen,Kiara,281.22,469
+P0105,Fashion Item 105,Fashion,Voltix,576.92,1149
+P0106,Electronics Item 106,Electronics,Kiara,3530.42,6039
+P0107,Footwear Item 107,Footwear,Voltix,1009.81,1709
+P0108,Fashion Item 108,Fashion,Voltix,880.8,1529
+P0109,Fashion Item 109,Fashion,Zyro,503.68,1209
+P0110,Footwear Item 110,Footwear,Voltix,285.51,599
+P0111,Fashion Item 111,Fashion,UrbanNest,183.36,449
+P0112,Beauty Item 112,Beauty,Kiara,100.22,219
+P0113,Beauty Item 113,Beauty,Voltix,570.16,1249
+P0114,Fashion Item 114,Fashion,Kiara,282.89,489
+P0115,Fashion Item 115,Fashion,Kiara,544.16,1039
+P0116,Fashion Item 116,Fashion,Zyro,818.64,1529
+P0117,Electronics Item 117,Electronics,Kiara,2396.23,4479
+P0118,Electronics Item 118,Electronics,Zyro,2471.77,5079
+P0119,Fashion Item 119,Fashion,UrbanNest,636.59,1459
+P0120,Home Item 120,Home & Kitchen,Nimbus,889.34,1589
+P0121,Footwear Item 121,Footwear,Voltix,1100.27,2519
+P0122,Electronics Item 122,Electronics,Zyro,1257.73,2619
+P0123,Home Item 123,Home & Kitchen,Zyro,573.73,1479
+P0124,Fashion Item 124,Fashion,Kiara,627.09,1259
+P0125,Beauty Item 125,Beauty,Voltix,294.08,629
+P0126,Fashion Item 126,Fashion,Voltix,1423.53,2499
+P0127,Electronics Item 127,Electronics,Voltix,3094.48,7269
+P0128,Beauty Item 128,Beauty,UrbanNest,455.42,1069
+P0129,Beauty Item 129,Beauty,UrbanNest,437.84,1149
+P0130,Home Item 130,Home & Kitchen,Kiara,1246.39,2649
+P0131,Electronics Item 131,Electronics,Kiara,1694.64,3129
+P0132,Electronics Item 132,Electronics,Nimbus,2266.75,4429
+P0133,Fashion Item 133,Fashion,Kiara,401.62,1079
+P0134,Electronics Item 134,Electronics,Kiara,3051.56,7179
+P0135,Footwear Item 135,Footwear,UrbanNest,1004.41,2329
+P0136,Beauty Item 136,Beauty,Nimbus,454.67,909
+P0137,Fashion Item 137,Fashion,Nimbus,710.69,1299
+P0138,Electronics Item 138,Electronics,Kiara,2847.55,4759
+P0139,Home Item 139,Home & Kitchen,UrbanNest,421.61,1019
+P0140,Fashion Item 140,Fashion,Nimbus,573.25,1439
+P0141,Electronics Item 141,Electronics,Zyro,897.32,1969
+P0142,Electronics Item 142,Electronics,Nimbus,1162.12,2239
+P0143,Fashion Item 143,Fashion,UrbanNest,370.17,699
+P0144,Home Item 144,Home & Kitchen,Voltix,417.56,749
+P0145,Footwear Item 145,Footwear,Zyro,829.97,1939
+P0146,Footwear Item 146,Footwear,Aarav,380.41,679
+P0147,Fashion Item 147,Fashion,UrbanNest,537.69,1039
+P0148,Footwear Item 148,Footwear,UrbanNest,687.97,1939
+P0149,Fashion Item 149,Fashion,Zyro,373.12,629
+P0150,Home Item 150,Home & Kitchen,Nimbus,495.48,1199
+P0151,Home Item 151,Home & Kitchen,Aarav,637.81,1729
+P0152,Fashion Item 152,Fashion,Zyro,1059.38,2299
+P0153,Fashion Item 153,Fashion,Aarav,492.85,1019
+P0154,Beauty Item 154,Beauty,Zyro,74.24,159
+P0155,Footwear Item 155,Footwear,Zyro,1370.67,2529
+P0156,Home Item 156,Home & Kitchen,Zyro,1095.56,2889
+P0157,Fashion Item 157,Fashion,Zyro,1370.9,2479
+P0158,Fashion Item 158,Fashion,Kiara,621.58,1319
+P0159,Fashion Item 159,Fashion,Voltix,254.46,689
+P0160,Home Item 160,Home & Kitchen,Aarav,1240.44,2089
+P0161,Electronics Item 161,Electronics,Zyro,3750.3,6539
+P0162,Home Item 162,Home & Kitchen,Zyro,755.5,1759
+P0163,Fashion Item 163,Fashion,Zyro,513.87,1079
+P0164,Electronics Item 164,Electronics,Kiara,1207.63,2939
+P0165,Footwear Item 165,Footwear,Kiara,872.14,1829
+P0166,Fashion Item 166,Fashion,Zyro,308.74,749
+P0167,Footwear Item 167,Footwear,Nimbus,787.32,1779
+P0168,Electronics Item 168,Electronics,Aarav,2785.47,6659
+P0169,Footwear Item 169,Footwear,UrbanNest,1002.14,2169
+P0170,Beauty Item 170,Beauty,Voltix,183.1,499
+P0171,Footwear Item 171,Footwear,Nimbus,1261.94,2609
+P0172,Beauty Item 172,Beauty,Zyro,254.72,629
+P0173,Electronics Item 173,Electronics,Voltix,717.37,1829
+P0174,Home Item 174,Home & Kitchen,Voltix,152.65,349
+P0175,Electronics Item 175,Electronics,Aarav,3717.72,6989
+P0176,Home Item 176,Home & Kitchen,Voltix,780.94,1779
+P0177,Fashion Item 177,Fashion,Aarav,198.71,369
+P0178,Fashion Item 178,Fashion,Aarav,826.04,1389
+P0179,Electronics Item 179,Electronics,Aarav,1505.37,2569
+P0180,Fashion Item 180,Fashion,Nimbus,356.21,879
+P0181,Electronics Item 181,Electronics,Nimbus,4328.43,7429
+P0182,Fashion Item 182,Fashion,UrbanNest,1363.2,2409
+P0183,Home Item 183,Home & Kitchen,Voltix,810.18,2269
+P0184,Home Item 184,Home & Kitchen,UrbanNest,532.97,899
+P0185,Electronics Item 185,Electronics,Zyro,683.13,1159
+P0186,Footwear Item 186,Footwear,Nimbus,358.24,669
+P0187,Electronics Item 187,Electronics,Voltix,385.17,769
+P0188,Beauty Item 188,Beauty,Nimbus,877.76,1469
+P0189,Fashion Item 189,Fashion,Voltix,274.8,689
+P0190,Fashion Item 190,Fashion,Voltix,1037.93,1909
+P0191,Electronics Item 191,Electronics,Nimbus,1606.66,2789
+P0192,Footwear Item 192,Footwear,Kiara,1329.43,2799
+P0193,Electronics Item 193,Electronics,Zyro,2805.72,6609
+P0194,Footwear Item 194,Footwear,Kiara,594.5,1289
+P0195,Electronics Item 195,Electronics,UrbanNest,1760.61,2969
+P0196,Beauty Item 196,Beauty,Kiara,438.68,819
+P0197,Fashion Item 197,Fashion,Aarav,203.94,419
+P0198,Fashion Item 198,Fashion,Aarav,135.54,359
+P0199,Beauty Item 199,Beauty,Aarav,658.36,1259
+P0200,Beauty Item 200,Beauty,Zyro,320.01,769
+P0201,Electronics Item 201,Electronics,Aarav,2501.68,4189
+P0202,Electronics Item 202,Electronics,Nimbus,2405.39,5019
+P0203,Electronics Item 203,Electronics,Nimbus,1464.94,2909
+P0204,Electronics Item 204,Electronics,Kiara,3718.35,6199
+P0205,Home Item 205,Home & Kitchen,UrbanNest,144.77,269
+P0206,Electronics Item 206,Electronics,Kiara,645.62,1369
+P0207,Home Item 207,Home & Kitchen,Kiara,1365.24,2799
+P0208,Home Item 208,Home & Kitchen,Voltix,1532.11,2659
+P0209,Footwear Item 209,Footwear,Kiara,431.71,739
+P0210,Home Item 210,Home & Kitchen,Kiara,828.54,1759
+P0211,Electronics Item 211,Electronics,Aarav,2612.17,5979
+P0212,Beauty Item 212,Beauty,Aarav,272.15,499
+P0213,Electronics Item 213,Electronics,Voltix,206.21,529
+P0214,Home Item 214,Home & Kitchen,UrbanNest,920.81,2049
+P0215,Fashion Item 215,Fashion,Voltix,713.92,2009
+P0216,Home Item 216,Home & Kitchen,Nimbus,1264.18,2259
+P0217,Fashion Item 217,Fashion,Nimbus,245.92,679
+P0218,Home Item 218,Home & Kitchen,Nimbus,870.43,1789
+P0219,Footwear Item 219,Footwear,Zyro,711.68,1189
+P0220,Electronics Item 220,Electronics,Aarav,2192.33,5079
+P0221,Footwear Item 221,Footwear,UrbanNest,1073.52,1949
+P0222,Home Item 222,Home & Kitchen,Zyro,690.33,1799
+P0223,Fashion Item 223,Fashion,UrbanNest,381.97,999
+P0224,Fashion Item 224,Fashion,Voltix,593.22,1459
+P0225,Footwear Item 225,Footwear,Zyro,1128.08,2049
+P0226,Footwear Item 226,Footwear,Aarav,516.25,1019
+P0227,Fashion Item 227,Fashion,Zyro,194.7,349
+P0228,Footwear Item 228,Footwear,Zyro,1044.68,2479
+P0229,Electronics Item 229,Electronics,Kiara,889.34,2259
+P0230,Home Item 230,Home & Kitchen,Nimbus,822.25,1689
+P0231,Fashion Item 231,Fashion,Zyro,121.6,339
+P0232,Fashion Item 232,Fashion,Voltix,419.46,889
+P0233,Footwear Item 233,Footwear,Nimbus,370.91,629
+P0234,Home Item 234,Home & Kitchen,Aarav,527.02,1029
+P0235,Footwear Item 235,Footwear,UrbanNest,1286.13,2699
+P0236,Home Item 236,Home & Kitchen,Voltix,781.73,1959
+P0237,Beauty Item 237,Beauty,Kiara,176.18,379
+P0238,Fashion Item 238,Fashion,UrbanNest,277.42,569
+P0239,Home Item 239,Home & Kitchen,UrbanNest,256.25,539
+P0240,Fashion Item 240,Fashion,UrbanNest,1055.05,2169
+P0241,Home Item 241,Home & Kitchen,Nimbus,591.04,999
+P0242,Footwear Item 242,Footwear,UrbanNest,1389.85,3489
+P0243,Electronics Item 243,Electronics,Zyro,2076.48,4619
+P0244,Beauty Item 244,Beauty,Voltix,580.3,1499
+P0245,Fashion Item 245,Fashion,Nimbus,380.0,839
+P0246,Electronics Item 246,Electronics,Aarav,2849.36,7619
+P0247,Electronics Item 247,Electronics,Nimbus,3254.37,7419
+P0248,Home Item 248,Home & Kitchen,Aarav,303.35,679
+P0249,Fashion Item 249,Fashion,Nimbus,1318.36,2479
+P0250,Fashion Item 250,Fashion,Kiara,624.19,1079
+P0251,Beauty Item 251,Beauty,Zyro,166.32,349
+P0252,Fashion Item 252,Fashion,Voltix,603.35,1109
+P0253,Home Item 253,Home & Kitchen,Voltix,193.7,429
+P0254,Home Item 254,Home & Kitchen,UrbanNest,790.42,1879
+P0255,Fashion Item 255,Fashion,UrbanNest,627.38,1619
+P0256,Footwear Item 256,Footwear,Voltix,672.37,1499
+P0257,Fashion Item 257,Fashion,UrbanNest,538.97,999
+P0258,Fashion Item 258,Fashion,Voltix,189.55,379
+P0259,Beauty Item 259,Beauty,Zyro,424.38,1049
+P0260,Home Item 260,Home & Kitchen,Aarav,488.08,909
+P0261,Footwear Item 261,Footwear,Voltix,717.9,1929
+P0262,Electronics Item 262,Electronics,Aarav,1652.86,4249
+P0263,Electronics Item 263,Electronics,Nimbus,2526.02,6389
+P0264,Fashion Item 264,Fashion,Zyro,884.97,1699
+P0265,Footwear Item 265,Footwear,Voltix,1439.36,3419
+P0266,Electronics Item 266,Electronics,Kiara,2971.84,5209
+P0267,Footwear Item 267,Footwear,Kiara,588.94,1579
+P0268,Fashion Item 268,Fashion,Aarav,1296.27,2219
+P0269,Electronics Item 269,Electronics,Zyro,1520.57,4329
+P0270,Home Item 270,Home & Kitchen,Nimbus,422.33,729
+P0271,Home Item 271,Home & Kitchen,Zyro,684.56,1789
+P0272,Electronics Item 272,Electronics,Voltix,476.48,1339
+P0273,Home Item 273,Home & Kitchen,Kiara,487.67,1169
+P0274,Fashion Item 274,Fashion,Zyro,160.19,369
+P0275,Fashion Item 275,Fashion,Zyro,255.71,479
+P0276,Home Item 276,Home & Kitchen,Aarav,470.57,819
+P0277,Fashion Item 277,Fashion,Voltix,745.11,1669
+P0278,Fashion Item 278,Fashion,UrbanNest,573.43,1389
+P0279,Fashion Item 279,Fashion,Kiara,528.86,1259
+P0280,Footwear Item 280,Footwear,Nimbus,1262.5,2219
+P0281,Electronics Item 281,Electronics,Nimbus,686.66,1889
+P0282,Fashion Item 282,Fashion,Nimbus,829.62,1809
+P0283,Footwear Item 283,Footwear,Zyro,866.64,2139
+P0284,Beauty Item 284,Beauty,Aarav,148.9,339
+P0285,Fashion Item 285,Fashion,Voltix,630.77,1519
+P0286,Footwear Item 286,Footwear,Nimbus,457.45,839
+P0287,Footwear Item 287,Footwear,Voltix,1044.65,2529
+P0288,Electronics Item 288,Electronics,UrbanNest,1218.78,2119
+P0289,Home Item 289,Home & Kitchen,UrbanNest,178.53,339
+P0290,Beauty Item 290,Beauty,Aarav,173.08,409
+P0291,Footwear Item 291,Footwear,Zyro,714.03,1949
+P0292,Footwear Item 292,Footwear,Nimbus,1037.21,2639
+P0293,Electronics Item 293,Electronics,Nimbus,1545.72,3219
+P0294,Beauty Item 294,Beauty,Kiara,361.15,649
+P0295,Fashion Item 295,Fashion,Kiara,565.91,1269
+P0296,Beauty Item 296,Beauty,UrbanNest,598.21,1329
+P0297,Home Item 297,Home & Kitchen,Aarav,1417.33,2449
+P0298,Footwear Item 298,Footwear,Kiara,1502.08,3289
+P0299,Electronics Item 299,Electronics,Kiara,2504.04,6379
+P0300,Beauty Item 300,Beauty,Aarav,300.31,759
+P0301,Fashion Item 301,Fashion,Nimbus,876.98,1559
+P0302,Beauty Item 302,Beauty,UrbanNest,422.51,899
+P0303,Fashion Item 303,Fashion,Kiara,1353.31,2479
+P0304,Beauty Item 304,Beauty,Zyro,566.59,1149
+P0305,Fashion Item 305,Fashion,UrbanNest,595.27,1479
+P0306,Home Item 306,Home & Kitchen,Zyro,828.12,2009
+P0307,Fashion Item 307,Fashion,Zyro,925.61,2409
+P0308,Electronics Item 308,Electronics,Nimbus,697.56,1859
+P0309,Fashion Item 309,Fashion,Kiara,1196.19,2379
+P0310,Fashion Item 310,Fashion,UrbanNest,590.88,1079
+P0311,Home Item 311,Home & Kitchen,Zyro,614.61,1179
+P0312,Beauty Item 312,Beauty,Aarav,264.33,459
+P0313,Home Item 313,Home & Kitchen,Voltix,691.38,1199
+P0314,Beauty Item 314,Beauty,Voltix,492.06,839
+P0315,Fashion Item 315,Fashion,UrbanNest,368.26,679
+P0316,Electronics Item 316,Electronics,Aarav,793.0,1689
+P0317,Electronics Item 317,Electronics,UrbanNest,1131.29,2589
+P0318,Beauty Item 318,Beauty,Aarav,62.48,169
+P0319,Electronics Item 319,Electronics,Zyro,3106.23,5319
+P0320,Beauty Item 320,Beauty,Nimbus,180.76,429
+P0321,Beauty Item 321,Beauty,Nimbus,516.31,1329
+P0322,Footwear Item 322,Footwear,Aarav,608.42,1639
+P0323,Home Item 323,Home & Kitchen,Voltix,608.1,1479
+P0324,Beauty Item 324,Beauty,Nimbus,794.05,1409
+P0325,Footwear Item 325,Footwear,Voltix,340.03,579
+P0326,Home Item 326,Home & Kitchen,Nimbus,903.05,2189
+P0327,Fashion Item 327,Fashion,UrbanNest,794.31,1419
+P0328,Footwear Item 328,Footwear,Nimbus,1202.3,2419
+P0329,Electronics Item 329,Electronics,Aarav,3285.62,7779
+P0330,Footwear Item 330,Footwear,Zyro,376.47,889
+P0331,Beauty Item 331,Beauty,Voltix,480.8,1069
+P0332,Home Item 332,Home & Kitchen,Kiara,840.55,2179
+P0333,Electronics Item 333,Electronics,UrbanNest,1972.42,3849
+P0334,Beauty Item 334,Beauty,Nimbus,143.02,399
+P0335,Home Item 335,Home & Kitchen,Aarav,394.54,689
+P0336,Fashion Item 336,Fashion,UrbanNest,662.82,1229
+P0337,Home Item 337,Home & Kitchen,Zyro,914.98,2099
+P0338,Electronics Item 338,Electronics,Aarav,2173.9,4589
+P0339,Fashion Item 339,Fashion,Nimbus,240.02,529
+P0340,Beauty Item 340,Beauty,Aarav,134.65,229
+P0341,Footwear Item 341,Footwear,Nimbus,765.29,1619
+P0342,Fashion Item 342,Fashion,Nimbus,322.15,549
+P0343,Beauty Item 343,Beauty,Zyro,184.82,339
+P0344,Fashion Item 344,Fashion,Zyro,978.61,1799
+P0345,Footwear Item 345,Footwear,Zyro,1017.12,1929
+P0346,Electronics Item 346,Electronics,Kiara,2766.35,5329
+P0347,Home Item 347,Home & Kitchen,Nimbus,529.55,1179
+P0348,Fashion Item 348,Fashion,Aarav,191.1,509
+P0349,Home Item 349,Home & Kitchen,Kiara,185.12,389
+P0350,Home Item 350,Home & Kitchen,Voltix,135.9,249
+P0351,Fashion Item 351,Fashion,Zyro,837.36,2199
+P0352,Home Item 352,Home & Kitchen,Nimbus,1362.24,2909
+P0353,Fashion Item 353,Fashion,Nimbus,264.23,639
+P0354,Beauty Item 354,Beauty,UrbanNest,661.82,1429
+P0355,Beauty Item 355,Beauty,Kiara,204.01,509
+P0356,Home Item 356,Home & Kitchen,UrbanNest,1043.34,2009
+P0357,Footwear Item 357,Footwear,Aarav,838.16,1639
+P0358,Footwear Item 358,Footwear,Voltix,1078.92,2359
+P0359,Home Item 359,Home & Kitchen,Kiara,1060.74,2569
+P0360,Fashion Item 360,Fashion,Aarav,922.97,2199
+P0361,Fashion Item 361,Fashion,Aarav,886.15,2219
+P0362,Footwear Item 362,Footwear,Aarav,768.52,1299
+P0363,Home Item 363,Home & Kitchen,Voltix,969.44,2379
+P0364,Fashion Item 364,Fashion,Kiara,487.95,1069
+P0365,Fashion Item 365,Fashion,Voltix,332.35,699
+P0366,Beauty Item 366,Beauty,Voltix,294.59,569
+P0367,Beauty Item 367,Beauty,Kiara,338.29,629
+P0368,Electronics Item 368,Electronics,Zyro,2092.92,4689
+P0369,Home Item 369,Home & Kitchen,Kiara,924.56,1929
+P0370,Fashion Item 370,Fashion,Aarav,677.99,1179
+P0371,Beauty Item 371,Beauty,Aarav,480.6,1269
+P0372,Beauty Item 372,Beauty,Kiara,105.45,229
+P0373,Fashion Item 373,Fashion,Aarav,877.72,2209
+P0374,Home Item 374,Home & Kitchen,UrbanNest,813.07,2249
+P0375,Fashion Item 375,Fashion,UrbanNest,431.11,1109
+P0376,Footwear Item 376,Footwear,Voltix,968.37,2349
+P0377,Footwear Item 377,Footwear,Aarav,883.15,1799
+P0378,Beauty Item 378,Beauty,Voltix,161.97,299
+P0379,Electronics Item 379,Electronics,Kiara,4522.9,7729
+P0380,Home Item 380,Home & Kitchen,Voltix,700.96,1189
+P0381,Electronics Item 381,Electronics,Kiara,3879.08,6809
+P0382,Electronics Item 382,Electronics,Aarav,3025.27,6319
+P0383,Home Item 383,Home & Kitchen,Aarav,1061.98,2329
+P0384,Fashion Item 384,Fashion,Voltix,175.3,379
+P0385,Electronics Item 385,Electronics,Zyro,3984.89,6739
+P0386,Fashion Item 386,Fashion,Kiara,675.9,1359
+P0387,Home Item 387,Home & Kitchen,Voltix,1420.7,2649
+P0388,Beauty Item 388,Beauty,Aarav,248.68,679
+P0389,Home Item 389,Home & Kitchen,UrbanNest,1198.2,2019
+P0390,Beauty Item 390,Beauty,Kiara,268.41,559
+P0391,Fashion Item 391,Fashion,Nimbus,950.76,1899
+P0392,Fashion Item 392,Fashion,Voltix,1373.84,2489
+P0393,Home Item 393,Home & Kitchen,Zyro,407.86,1099
+P0394,Fashion Item 394,Fashion,Zyro,366.93,1039
+P0395,Electronics Item 395,Electronics,UrbanNest,3573.68,6069
+P0396,Home Item 396,Home & Kitchen,Kiara,628.79,1559
+P0397,Fashion Item 397,Fashion,UrbanNest,345.95,919
+P0398,Footwear Item 398,Footwear,UrbanNest,1996.45,3419
+P0399,Home Item 399,Home & Kitchen,Zyro,172.65,389
+P0400,Footwear Item 400,Footwear,Nimbus,1763.48,3129
+P0401,Home Item 401,Home & Kitchen,Aarav,203.4,349
+P0402,Beauty Item 402,Beauty,Nimbus,410.69,1029
+P0403,Home Item 403,Home & Kitchen,Zyro,440.4,1199
+P0404,Home Item 404,Home & Kitchen,Aarav,758.85,2109
+P0405,Fashion Item 405,Fashion,Zyro,737.17,1759
+P0406,Fashion Item 406,Fashion,Aarav,370.5,939
+P0407,Home Item 407,Home & Kitchen,Voltix,684.13,1189
+P0408,Footwear Item 408,Footwear,Kiara,1594.61,2739
+P0409,Home Item 409,Home & Kitchen,Kiara,110.06,239
+P0410,Fashion Item 410,Fashion,UrbanNest,494.71,1129
+P0411,Fashion Item 411,Fashion,Zyro,329.5,729
+P0412,Electronics Item 412,Electronics,Zyro,2333.71,4179
+P0413,Fashion Item 413,Fashion,Aarav,296.98,769
+P0414,Electronics Item 414,Electronics,Voltix,2205.65,5689
+P0415,Fashion Item 415,Fashion,Aarav,856.39,2039
+P0416,Fashion Item 416,Fashion,Voltix,475.38,959
+P0417,Electronics Item 417,Electronics,Aarav,2465.6,4669
+P0418,Electronics Item 418,Electronics,Nimbus,2431.73,4069
+P0419,Home Item 419,Home & Kitchen,Voltix,313.02,869
+P0420,Fashion Item 420,Fashion,UrbanNest,856.04,1949
+P0421,Electronics Item 421,Electronics,UrbanNest,1113.98,2609
+P0422,Electronics Item 422,Electronics,Aarav,1773.51,4919
+P0423,Fashion Item 423,Fashion,Voltix,1204.99,2199
+P0424,Fashion Item 424,Fashion,UrbanNest,798.38,1749
+P0425,Electronics Item 425,Electronics,Kiara,1686.35,3349
+P0426,Electronics Item 426,Electronics,Voltix,2060.17,4449
+P0427,Beauty Item 427,Beauty,Kiara,595.62,1349
+P0428,Electronics Item 428,Electronics,Nimbus,2010.0,5229
+P0429,Fashion Item 429,Fashion,Aarav,864.27,1509
+P0430,Home Item 430,Home & Kitchen,Zyro,512.42,1349
+P0431,Fashion Item 431,Fashion,Nimbus,973.92,1969
+P0432,Home Item 432,Home & Kitchen,Voltix,409.29,689
+P0433,Home Item 433,Home & Kitchen,UrbanNest,931.41,2209
+P0434,Fashion Item 434,Fashion,Nimbus,722.31,1539
+P0435,Fashion Item 435,Fashion,Aarav,267.67,499
+P0436,Fashion Item 436,Fashion,Zyro,890.08,2149
+P0437,Fashion Item 437,Fashion,Nimbus,637.46,1569
+P0438,Fashion Item 438,Fashion,Aarav,622.79,1649
+P0439,Fashion Item 439,Fashion,Voltix,561.6,1579
+P0440,Footwear Item 440,Footwear,Aarav,1366.76,3249
+P0441,Beauty Item 441,Beauty,Kiara,462.1,889
+P0442,Fashion Item 442,Fashion,Kiara,733.51,1989
+P0443,Footwear Item 443,Footwear,Voltix,1148.39,2119
+P0444,Fashion Item 444,Fashion,Aarav,945.18,2069
+P0445,Home Item 445,Home & Kitchen,Voltix,1176.78,2409
+P0446,Beauty Item 446,Beauty,Aarav,637.36,1489
+P0447,Footwear Item 447,Footwear,Voltix,1178.4,2289
+P0448,Beauty Item 448,Beauty,Voltix,344.43,639
+P0449,Beauty Item 449,Beauty,UrbanNest,511.99,1379
+P0450,Footwear Item 450,Footwear,Nimbus,1406.37,2459
+P0451,Fashion Item 451,Fashion,Kiara,824.62,1659
+P0452,Beauty Item 452,Beauty,Voltix,593.84,1159
+P0453,Home Item 453,Home & Kitchen,UrbanNest,779.83,1619
+P0454,Home Item 454,Home & Kitchen,UrbanNest,820.97,2199
+P0455,Footwear Item 455,Footwear,Nimbus,1596.13,3459
+P0456,Fashion Item 456,Fashion,Voltix,740.63,1879
+P0457,Footwear Item 457,Footwear,Nimbus,1332.36,2789
+P0458,Footwear Item 458,Footwear,Kiara,1501.05,2609
+P0459,Electronics Item 459,Electronics,Voltix,2460.17,5259
+P0460,Fashion Item 460,Fashion,UrbanNest,687.5,1709
+P0461,Home Item 461,Home & Kitchen,Zyro,1414.18,2969
+P0462,Home Item 462,Home & Kitchen,Voltix,890.15,2049
+P0463,Beauty Item 463,Beauty,UrbanNest,127.5,219
+P0464,Home Item 464,Home & Kitchen,Aarav,364.77,799
+P0465,Beauty Item 465,Beauty,Aarav,290.55,529
+P0466,Fashion Item 466,Fashion,Voltix,846.34,1799
+P0467,Beauty Item 467,Beauty,Kiara,155.02,379
+P0468,Home Item 468,Home & Kitchen,Nimbus,1397.34,2709
+P0469,Electronics Item 469,Electronics,UrbanNest,599.12,1689
+P0470,Footwear Item 470,Footwear,Nimbus,1672.88,3019
+P0471,Fashion Item 471,Fashion,Zyro,1328.81,2319
+P0472,Fashion Item 472,Fashion,Voltix,1211.92,2489
+P0473,Footwear Item 473,Footwear,Voltix,226.13,549
+P0474,Footwear Item 474,Footwear,Aarav,767.09,1949
+P0475,Home Item 475,Home & Kitchen,Nimbus,1282.96,2419
+P0476,Fashion Item 476,Fashion,Nimbus,939.99,2329
+P0477,Fashion Item 477,Fashion,Nimbus,687.49,1439
+P0478,Fashion Item 478,Fashion,Nimbus,474.65,839
+P0479,Beauty Item 479,Beauty,Voltix,340.3,629
+P0480,Fashion Item 480,Fashion,Aarav,424.05,1199
+P0481,Electronics Item 481,Electronics,UrbanNest,3380.88,6429
+P0482,Footwear Item 482,Footwear,UrbanNest,1168.03,3309
+P0483,Electronics Item 483,Electronics,Kiara,1680.56,3899
+P0484,Fashion Item 484,Fashion,UrbanNest,1068.59,2409
+P0485,Beauty Item 485,Beauty,UrbanNest,509.64,1089
+P0486,Footwear Item 486,Footwear,UrbanNest,970.39,1889
+P0487,Fashion Item 487,Fashion,UrbanNest,322.19,539
+P0488,Fashion Item 488,Fashion,Kiara,559.46,1419
+P0489,Beauty Item 489,Beauty,UrbanNest,351.59,679
+P0490,Footwear Item 490,Footwear,Voltix,351.5,889
+P0491,Electronics Item 491,Electronics,Aarav,3083.26,7119
+P0492,Beauty Item 492,Beauty,Nimbus,176.58,319
+P0493,Beauty Item 493,Beauty,Aarav,522.08,1419
+P0494,Beauty Item 494,Beauty,Nimbus,67.09,189
+P0495,Fashion Item 495,Fashion,Aarav,316.42,719
+P0496,Electronics Item 496,Electronics,Zyro,2680.9,5829
+P0497,Electronics Item 497,Electronics,UrbanNest,3469.18,7659
+P0498,Home Item 498,Home & Kitchen,Aarav,183.27,369
+P0499,Electronics Item 499,Electronics,UrbanNest,1237.66,2319
+P0500,Electronics Item 500,Electronics,Kiara,2522.3,4939
+P0501,Footwear Item 501,Footwear,UrbanNest,1779.58,3329
+P0502,Home Item 502,Home & Kitchen,Voltix,671.51,1399
+P0503,Home Item 503,Home & Kitchen,Voltix,842.17,1829
+P0504,Beauty Item 504,Beauty,Zyro,244.56,639
+P0505,Electronics Item 505,Electronics,Zyro,810.52,1359
+P0506,Beauty Item 506,Beauty,Aarav,97.18,189
+P0507,Beauty Item 507,Beauty,Aarav,431.6,1059
+P0508,Fashion Item 508,Fashion,Kiara,1168.4,2239
+P0509,Fashion Item 509,Fashion,Kiara,324.07,669
+P0510,Beauty Item 510,Beauty,Kiara,423.47,939
+P0511,Electronics Item 511,Electronics,Nimbus,3042.29,6039
+P0512,Fashion Item 512,Fashion,Aarav,389.05,959
+P0513,Footwear Item 513,Footwear,Nimbus,983.64,1659
+P0514,Footwear Item 514,Footwear,UrbanNest,1506.54,3279
+P0515,Fashion Item 515,Fashion,Voltix,512.15,1039
+P0516,Beauty Item 516,Beauty,Zyro,195.0,519
+P0517,Footwear Item 517,Footwear,Aarav,438.24,769
+P0518,Electronics Item 518,Electronics,UrbanNest,2605.19,5009
+P0519,Beauty Item 519,Beauty,Zyro,295.76,789
+P0520,Beauty Item 520,Beauty,UrbanNest,662.07,1449
+P0521,Fashion Item 521,Fashion,Aarav,668.03,1609
+P0522,Fashion Item 522,Fashion,Nimbus,390.47,829
+P0523,Fashion Item 523,Fashion,UrbanNest,194.81,429
+P0524,Fashion Item 524,Fashion,Voltix,1240.18,2279
+P0525,Fashion Item 525,Fashion,Zyro,958.8,1949
+P0526,Home Item 526,Home & Kitchen,Nimbus,864.92,1879
+P0527,Fashion Item 527,Fashion,Aarav,511.19,1299
+P0528,Fashion Item 528,Fashion,Aarav,233.96,399
+P0529,Footwear Item 529,Footwear,Kiara,953.4,2239
+P0530,Fashion Item 530,Fashion,Aarav,211.64,579
+P0531,Fashion Item 531,Fashion,Kiara,835.14,1969
+P0532,Electronics Item 532,Electronics,Voltix,2846.04,7189
+P0533,Electronics Item 533,Electronics,Zyro,3281.95,7429
+P0534,Electronics Item 534,Electronics,Aarav,465.06,839
+P0535,Footwear Item 535,Footwear,Nimbus,799.75,1799
+P0536,Electronics Item 536,Electronics,Voltix,2318.08,4989
+P0537,Beauty Item 537,Beauty,Nimbus,416.54,759
+P0538,Home Item 538,Home & Kitchen,Zyro,977.7,2049
+P0539,Electronics Item 539,Electronics,Kiara,2267.82,4269
+P0540,Home Item 540,Home & Kitchen,Aarav,239.56,509
+P0541,Fashion Item 541,Fashion,Zyro,278.73,639
+P0542,Beauty Item 542,Beauty,UrbanNest,484.82,1019
+P0543,Home Item 543,Home & Kitchen,Aarav,1456.23,2449
+P0544,Home Item 544,Home & Kitchen,Nimbus,93.86,249
+P0545,Home Item 545,Home & Kitchen,Zyro,662.34,1159
+P0546,Fashion Item 546,Fashion,UrbanNest,399.57,789
+P0547,Fashion Item 547,Fashion,UrbanNest,1414.33,2389
+P0548,Electronics Item 548,Electronics,Voltix,1203.92,2919
+P0549,Electronics Item 549,Electronics,Nimbus,1700.92,3819
+P0550,Beauty Item 550,Beauty,Aarav,429.86,1139
+P0551,Electronics Item 551,Electronics,UrbanNest,471.68,1299
+P0552,Fashion Item 552,Fashion,Zyro,433.04,929
+P0553,Electronics Item 553,Electronics,Kiara,2695.81,7239
+P0554,Fashion Item 554,Fashion,Zyro,865.61,1729
+P0555,Home Item 555,Home & Kitchen,Zyro,775.23,1579
+P0556,Electronics Item 556,Electronics,Kiara,3101.1,5289
+P0557,Fashion Item 557,Fashion,Aarav,981.79,1699
+P0558,Footwear Item 558,Footwear,Voltix,525.01,1239
+P0559,Home Item 559,Home & Kitchen,Aarav,1661.25,2859
+P0560,Beauty Item 560,Beauty,Voltix,221.46,609
+P0561,Footwear Item 561,Footwear,Nimbus,932.61,1749
+P0562,Home Item 562,Home & Kitchen,Zyro,256.96,519
+P0563,Footwear Item 563,Footwear,Voltix,912.17,2079
+P0564,Footwear Item 564,Footwear,Nimbus,1287.94,2319
+P0565,Electronics Item 565,Electronics,Kiara,1853.8,4229
+P0566,Beauty Item 566,Beauty,Voltix,568.98,1179
+P0567,Footwear Item 567,Footwear,UrbanNest,791.9,1519
+P0568,Footwear Item 568,Footwear,Kiara,954.38,2289
+P0569,Fashion Item 569,Fashion,UrbanNest,295.33,779
+P0570,Electronics Item 570,Electronics,Aarav,3958.84,7559
+P0571,Footwear Item 571,Footwear,Zyro,1085.82,2739
+P0572,Fashion Item 572,Fashion,Voltix,342.2,849
+P0573,Electronics Item 573,Electronics,Nimbus,439.6,1099
+P0574,Home Item 574,Home & Kitchen,Zyro,359.15,669
+P0575,Fashion Item 575,Fashion,UrbanNest,269.62,629
+P0576,Electronics Item 576,Electronics,Zyro,3092.62,5779
+P0577,Beauty Item 577,Beauty,Nimbus,83.13,169
+P0578,Electronics Item 578,Electronics,Aarav,1143.79,2399
+P0579,Home Item 579,Home & Kitchen,Zyro,765.54,1329
+P0580,Electronics Item 580,Electronics,Voltix,306.09,619
+P0581,Fashion Item 581,Fashion,Aarav,351.47,859
+P0582,Fashion Item 582,Fashion,Voltix,1209.08,2029
+P0583,Fashion Item 583,Fashion,Nimbus,931.65,2179
+P0584,Home Item 584,Home & Kitchen,Voltix,706.91,1509
+P0585,Fashion Item 585,Fashion,Nimbus,834.57,1879
+P0586,Electronics Item 586,Electronics,UrbanNest,3646.79,6819
+P0587,Home Item 587,Home & Kitchen,Kiara,199.95,429
+P0588,Fashion Item 588,Fashion,Aarav,913.97,2089
+P0589,Fashion Item 589,Fashion,Aarav,1099.92,2149
+P0590,Home Item 590,Home & Kitchen,UrbanNest,1045.01,2209
+P0591,Fashion Item 591,Fashion,Aarav,428.45,1209
+P0592,Fashion Item 592,Fashion,UrbanNest,735.66,1439
+P0593,Footwear Item 593,Footwear,Aarav,377.69,969
+P0594,Beauty Item 594,Beauty,Zyro,689.87,1169
+P0595,Electronics Item 595,Electronics,Voltix,3146.25,5869
+P0596,Fashion Item 596,Fashion,Nimbus,744.47,1679
+P0597,Electronics Item 597,Electronics,Kiara,2456.42,6729
+P0598,Footwear Item 598,Footwear,Voltix,323.51,749
+P0599,Fashion Item 599,Fashion,Zyro,748.26,1459
+P0600,Electronics Item 600,Electronics,Zyro,1619.97,2819

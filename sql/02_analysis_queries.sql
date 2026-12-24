@@ -405,3 +405,56 @@ SELECT
 FROM grouped
 GROUP BY customer_group
 ORDER BY customer_group;
+
+-- Q23: How many days pass between a customer's delivered orders?
+WITH gaps AS (
+    SELECT
+        customer_id,
+        DATEDIFF(
+            order_date,
+            LAG(order_date) OVER (
+                PARTITION BY customer_id
+                ORDER BY order_date, order_id
+            )
+        ) AS days_gap
+    FROM orders
+    WHERE order_status = 'Delivered'
+)
+SELECT
+    COUNT(*) AS repeat_purchases,
+    ROUND(AVG(days_gap), 1) AS avg_days_gap,
+    ROUND(100 * AVG(days_gap <= 30), 2) AS within_30_days_pct,
+    ROUND(100 * AVG(days_gap <= 90), 2) AS within_90_days_pct
+FROM gaps
+WHERE days_gap IS NOT NULL;
+
+-- Q24: What is the 3-month moving average of the RTO rate?
+WITH monthly AS (
+    SELECT
+        DATE_FORMAT(order_date, '%Y-%m') AS order_month,
+        ROUND(100 * AVG(is_rto), 2) AS rto_rate_pct
+    FROM vw_shipped_orders
+    GROUP BY order_month
+)
+SELECT
+    order_month,
+    rto_rate_pct,
+    ROUND(AVG(rto_rate_pct) OVER (
+        ORDER BY order_month
+        ROWS BETWEEN 2 PRECEDING AND CURRENT ROW
+    ), 2) AS moving_avg_3m
+FROM monthly
+ORDER BY order_month;
+
+-- Q25: Data quality report for the orders table
+SELECT
+    COUNT(*) AS total_orders,
+    COUNT(*) - COUNT(DISTINCT order_id) AS duplicate_ids,
+    SUM(quantity IS NULL) AS missing_quantity,
+    SUM(discount_pct IS NULL) AS missing_discount,
+    SUM(pincode IS NULL) AS missing_pincode,
+    SUM(courier_partner = 'Unknown') AS unknown_courier,
+    SUM(forward_shipping_cost IS NULL) AS missing_forward_cost,
+    SUM(delivery_date_invalid) AS flagged_delivery_dates,
+    SUM(delivery_date < order_date) AS delivery_before_order
+FROM orders;

@@ -25,6 +25,7 @@ RTO orders create shipping costs without any revenue. This project looks for whe
 - COD RTO is highest in Muzaffarpur, Gorakhpur and Alwar
 - DTDC has the highest COD RTO rate in all three city tiers (an association, not proof of cause)
 - Footwear and Fashion return rates are about 15%, against about 8% for other categories
+See [Business Insights and Recommendations](BUSINESS_REPORT.md) for details.
 
 ## Prediction Model
 Logistic Regression, using information available at order time. Trained on orders before July 2026 and tested on later orders.

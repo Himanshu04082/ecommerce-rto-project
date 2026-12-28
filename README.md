@@ -42,6 +42,7 @@ Logistic Regression, using information available at order time. Trained on order
 | Model (threshold 0.15) | 3,788 | 19.1% | 47.0% |
 
 ## Limitations
+- Most of the model's ranking power comes from payment mode. Within COD orders, test ROC-AUC is only 0.59, so the gain over simple rules is modest
 - About 81 of every 100 flagged orders are not RTO, so a flag should not be used to reject an order
 - The effect of confirmation calls is not measured; a controlled pilot is needed
 - Courier is assumed to be known at order time

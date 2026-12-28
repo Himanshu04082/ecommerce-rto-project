@@ -4,7 +4,14 @@ import pandas as pd
 import streamlit as st
 
 model_path = Path(__file__).parent.parent / "models" / "rto_model.joblib"
-saved = joblib.load(model_path)
+
+
+@st.cache_resource
+def load_model():
+    return joblib.load(model_path)
+
+
+saved = load_model()
 
 st.title("RTO Risk Predictor")
 st.caption("Trained on synthetic data. For learning and demonstration only.")
@@ -21,7 +28,7 @@ order = {
     "sales_channel": st.selectbox("Sales channel", ["App", "Website", "Marketplace"]),
     "category": st.selectbox("Category", [
         "Fashion", "Footwear", "Electronics", "Home & Kitchen", "Beauty"]),
-    "promised_delivery_days": st.slider("Promised delivery days", 1, 10, 4),
+    "promised_delivery_days": st.slider("Promised delivery days", 2, 10, 4),
     "discount_pct": st.selectbox("Discount %", [0, 5, 10, 20, 30, 40, 50, 60]),
     "quantity": st.slider("Quantity", 1, 5, 1),
     "order_value": st.number_input("Order value (Rs.)", 50.0, 40000.0, 1500.0),

@@ -25,6 +25,7 @@ RTO orders create shipping costs without any revenue. This project looks for whe
 - COD RTO is highest in Muzaffarpur, Gorakhpur and Alwar
 - DTDC has the highest COD RTO rate in all three city tiers (an association, not proof of cause)
 - Footwear and Fashion return rates are about 15%, against about 8% for other categories
+
 See [Business Insights and Recommendations](BUSINESS_REPORT.md) for details.
 
 ## Prediction Model
@@ -41,6 +42,16 @@ Logistic Regression, using information available at order time. Trained on order
 |---|---|---|---|
 | Every COD order | 9,037 | 14.9% | 87.1% |
 | Model (threshold 0.15) | 3,788 | 19.1% | 47.0% |
+
+## Is Acting Worth It? (assumption based)
+Assumed: a confirmation prevents 30% of RTOs and an RTO costs about Rs. 144 in shipping. Test period only.
+
+| Rule | Break-even cost per order | Net with Rs. 1 message | Net with Rs. 15 call |
+|---|---|---|---|
+| Every COD order | Rs. 6.42 | +Rs. 49,024 | -Rs. 77,494 |
+| Model | Rs. 8.27 | +Rs. 27,532 | -Rs. 25,500 |
+
+A cheap message to every COD order saves more than using the model. The 30% figure has not been measured.
 
 ## Limitations
 - Most of the model's ranking power comes from payment mode. Within COD orders, test ROC-AUC is only 0.59, so the gain over simple rules is modest
@@ -67,6 +78,7 @@ Python (Pandas, Matplotlib, SciPy, scikit-learn), MySQL, Excel, Power BI, Stream
 - `sql`: table creation and 25 analysis queries
 - `excel`: KPI report and pivot chart
 - `powerbi`: dashboard and screenshots
+- `src`: cleaning script
 - `models`: saved model
 - `app`: Streamlit app
 
@@ -74,7 +86,7 @@ Python (Pandas, Matplotlib, SciPy, scikit-learn), MySQL, Excel, Power BI, Stream
 1. `python -m venv .venv`
 2. `.\.venv\Scripts\Activate.ps1`
 3. `pip install -r requirements.txt`
-4. Run notebooks 01 and 02.
-5. For SQL: run `sql/01_create_tables.sql` in MySQL, then notebook 03 once, then `sql/02_analysis_queries.sql`.
+4. Run `python src/clean.py` to clean the data (or notebook 01), then notebook 02 for the analysis.
+5. For SQL: run `sql/01_create_tables.sql` in MySQL, then notebook 03 (it clears and reloads the tables), then `sql/02_analysis_queries.sql`.
 6. Run notebook 04 to train the model.
 7. `streamlit run app/app.py`

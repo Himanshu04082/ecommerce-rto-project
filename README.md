@@ -67,6 +67,10 @@ A cheap message to every COD order saves more than using the model. The 30% figu
 ![City detail](powerbi/screenshots/page3_city.png)
 
 ## Streamlit App
+**Live app:** https://rto-risk-predictor.streamlit.app/
+
+The app shows a customer's order history, scores a new order and suggests an action from the expected saving (assumption based).
+
 ![Customer profile](app/app_screenshot.png)
 ![Customer charts and order history](app/app_screenshot1.png)
 ![Risk prediction](app/app_screenshot2.png)

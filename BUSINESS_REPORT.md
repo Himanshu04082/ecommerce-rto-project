@@ -33,6 +33,24 @@ Period: January 2025 to November 2026. RTO rate = RTO / (Delivered + Returned + 
 | 4 | Collect reliable return reasons for Footwear and Fashion | Main reason identified by category |
 | 5 | Test loyalty offers for high-revenue customers | Repeat purchase rate against a control group |
 
+## A/B Test Plan (not yet run)
+**Question:** does a WhatsApp confirmation reduce RTO on COD orders?
+
+- **Groups:** split COD customers randomly 50/50. The test group gets a message before shipping; the control group follows the current process. A customer stays in the same group for the whole test.
+- **Main metric:** RTO rate among shipped orders.
+- **Also track:** cancellation rate, delivered orders per order placed, and message cost.
+- **Sample size:** baseline RTO 14.62%, 5% significance (two-sided), 80% power.
+
+| Reduction to detect | Test RTO rate | Shipped orders per group | Total |
+|---|---|---|---|
+| 30% | 10.23% | 887 | 1,774 |
+| 20% | 11.70% | 2,097 | 4,194 |
+| 10% | 13.16% | 8,783 | 17,566 |
+
+- **Duration:** this data averages about 1,900 shipped COD orders a month. Plan for a 20% reduction (about 10 weeks of orders), then wait until delivery results are known.
+- **Decision:** roll out if RTO falls, delivered orders per order placed do not drop, and the saving is higher than the message cost.
+- **Note:** these sizes assume independent orders. Repeat customers may increase the number needed.
+
 ## Estimated Impact (not measured)
 Assumption: a confirmation message prevents 30% of COD RTOs and costs Rs. 1 per order.
 

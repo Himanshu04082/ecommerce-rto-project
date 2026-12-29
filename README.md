@@ -67,7 +67,9 @@ A cheap message to every COD order saves more than using the model. The 30% figu
 ![City detail](powerbi/screenshots/page3_city.png)
 
 ## Streamlit App
-![App](app/app_screenshot.png)
+![Customer profile](app/app_screenshot.png)
+![Customer charts and order history](app/app_screenshot1.png)
+![Risk prediction](app/app_screenshot2.png)
 
 ## Tools
 Python (Pandas, Matplotlib, SciPy, scikit-learn), MySQL, Excel, Power BI, Streamlit

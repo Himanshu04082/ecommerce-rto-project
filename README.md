@@ -2,7 +2,7 @@
 
 An end-to-end project on Return to Origin (RTO) orders: cleaning, SQL, EDA, Excel, Power BI, a prediction model and a Streamlit app.
 
-**Data:** synthetic (artificially generated) for learning. Relationships such as higher RTO for COD and for one courier were built into the data, so the findings show the analysis method, not real market behaviour.
+**Data:** synthetic data generated with the help of Claude (an AI assistant) for learning. Relationships such as higher RTO for COD and for one courier were built into the data, so the findings show the analysis method, not real market behaviour. The generation script is not included.
 
 ## Business Problem
 RTO orders create shipping costs without any revenue. This project looks for where RTO and returns are high, and which orders to confirm before shipping.

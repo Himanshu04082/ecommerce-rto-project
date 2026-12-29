@@ -51,4 +51,4 @@ The result changes directly with the 30% assumption. It excludes packaging, dama
 ## Future Improvements
 - Add address quality, delivery attempts and confirmation status.
 - Choose the model threshold using cost, on validation data.
-- Publish the data generator.
+- Validate the approach on real order data.

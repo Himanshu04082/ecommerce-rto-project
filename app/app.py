@@ -8,6 +8,7 @@ ROOT = Path(__file__).parent.parent
 
 st.set_page_config(page_title="RTO Risk Predictor", layout="wide")
 
+
 @st.cache_resource
 def load_model():
     return joblib.load(ROOT / "models" / "rto_model.joblib")
@@ -132,23 +133,43 @@ order = {
     "past_rto": past_rto,
 }
 
+# Assumptions used for the decision
+with st.expander("Cost assumptions (change if needed)"):
+    success_rate = st.slider("RTOs prevented by a confirmation (%)", 5, 60, 30) / 100
+    message_cost = st.number_input("WhatsApp message cost (Rs.)", 0.0, 100.0, 1.0)
+    call_cost = st.number_input("Phone call cost (Rs.)", 0.0, 100.0, 15.0)
+LOSS_PER_RTO = 144  # average known shipping loss per RTO (Rs.)
+
 # Prediction
 if st.button("Predict risk"):
     row = pd.DataFrame([order])[saved["features"]]
     score = saved["model"].predict_proba(row)[0, 1]
     st.metric("RTO risk score", f"{score:.1%}")
     st.progress(float(score))
-    
+
     if customer_id:
         st.write(f"**Score for customer {customer_id}:** {len(mine)} orders on record, "
                  f"{past_rto} earlier RTOs used in this score.")
     else:
         st.write("**Score for a new customer:** no earlier RTOs used.")
 
-    if score >= saved["threshold"]:
-        st.error("High risk: send a WhatsApp confirmation before shipping.")
+    # Expected shipping loss avoided, minus the cost of each action
+    saving = score * success_rate * LOSS_PER_RTO
+    net = {"Send a WhatsApp confirmation": saving - message_cost,
+           "Call the customer": saving - call_cost}
+    action = max(net, key=net.get)
+
+    a, b, c = st.columns(3)
+    a.metric("Expected saving", f"Rs. {saving:.2f}")
+    b.metric("Net after message", f"Rs. {net['Send a WhatsApp confirmation']:.2f}")
+    c.metric("Net after call", f"Rs. {net['Call the customer']:.2f}")
+
+    if net[action] > 0:
+        st.warning(f"Suggested action: {action} before shipping.")
     else:
-        st.success("Below the risk threshold: process normally.")
+        st.success("Suggested action: process normally.")
+    st.caption("Estimate only. It assumes a message and a call prevent the same "
+               "share of RTOs, which has not been tested.")
 
 # Model information
 st.divider()
@@ -163,7 +184,7 @@ c3.metric("Precision", "19.1%")
 # Business interpretation
 st.subheader("How to read the result")
 st.write(
-    "Orders with a score of 15% or more are flagged for confirmation. "
-    "On test data, about 19 of every 100 flagged orders were actual RTOs, "
-    "so a flag should not be used to reject an order."
+    "The suggested action is the one with the highest expected net saving. "
+    "A risk score is not proof that an order will be returned, "
+    "so it should not be used to reject an order."
 )

@@ -138,6 +138,12 @@ if st.button("Predict risk"):
     score = saved["model"].predict_proba(row)[0, 1]
     st.metric("RTO risk score", f"{score:.1%}")
     st.progress(float(score))
+    
+    if customer_id:
+        st.write(f"**Score for customer {customer_id}:** {len(mine)} orders on record, "
+                 f"{past_rto} earlier RTOs used in this score.")
+    else:
+        st.write("**Score for a new customer:** no earlier RTOs used.")
 
     if score >= saved["threshold"]:
         st.error("High risk: send a WhatsApp confirmation before shipping.")
